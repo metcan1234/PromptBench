@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "promptbench"
+version = "2.0.0"
+description = "Production-quality LLM prompt evaluation system with Streamlit frontend"
+readme = "README.md"
+authors = [
+    {name = "PromptBench Team"},
+]
+license = {text = "MIT"}
+requires-python = ">=3.10"
+dependencies = [
+    "anthropic>=0.40.0",
+    "streamlit>=1.28.0",
+    "rouge-score>=0.1.2",
+    "plotly>=5.18.0",
+    "pandas>=2.0.0",
+    "python-dotenv>=1.0.0",
+]
+
+[project.urls]
+"Homepage" = "https://github.com/metcan1234/PromptBench"
+"Bug Tracker" = "https://github.com/metcan1234/PromptBench/issues"
+
+[tool.setuptools.packages.find]
+include = ["src*"]

@@ -1,0 +1,139 @@
+[
+    {
+        "name": "summarization",
+        "test_cases": [
+            {
+                "input": "Türkiye'nin doğusunda yer alan Van Gölü, hem yüzölçümü hem de su hacmi açısından ülkenin en büyük gölüdür. Sodalı suyu nedeniyle kış aylarında donmaz ve bu özelliği sayesinde bölgedeki ulaşıma ve balıkçılığa katkı sağlar. Van Gölü çevresinde tarih boyunca Urartular, Selçuklular ve Osmanlılar gibi birçok medeniyet yaşamıştır.",
+                "expected": "Van Gölü, Türkiye'nin en büyük gölüdür ve sodalı suyu sayesinde kışın donmaz."
+            },
+            {
+                "input": "Son yıllarda yapay zeka teknolojileri sağlık sektöründe devrim yaratmaktadır. Görüntü işleme algoritmaları sayesinde kanser teşhisi çok daha erken aşamalarda konulabilmektedir. Ayrıca robotik cerrahi sistemleri, ameliyatların daha hassas ve güvenli bir şekilde gerçekleştirilmesini sağlamaktadır.",
+                "expected": "Yapay zeka, sağlık sektöründe erken teşhis ve robotik cerrahi alanlarında devrim yaratmaktadır."
+            },
+            {
+                "input": "İstanbul Boğazı, Asya ile Avrupa kıtalarını birbirinden ayıran ve Karadeniz ile Marmara Denizi'ni birleştiren stratejik bir su yoludur. Her yıl binlerce gemi bu güzergahı kullanarak uluslararası ticarete katkıda bulunur. Boğazın iki yakasında tarihi yalılar, saraylar ve kaleler yer almaktadır.",
+                "expected": "İstanbul Boğazı, kıtaları ayıran ve denizleri birleştiren stratejik bir su yoludur."
+            },
+            {
+                "input": "Karagöz ve Hacivat, Osmanlı döneminde ortaya çıkmış geleneksel bir Türk gölge oyunudur. İki ana karakter arasındaki nükteli diyaloglar ve yanlış anlaşılmalar üzerine kurulu olan bu oyun, yüzyıllar boyunca halkı eğlendirmiştir. Günümüzde ramazan aylarında özel gösterimler düzenlenmektedir.",
+                "expected": "Karagöz ve Hacivat, Osmanlı'dan günümüze gelen geleneksel bir gölge oyunudur."
+            },
+            {
+                "input": "Ankara, Türkiye'nin başkenti ve ikinci büyük şehridir. Şehir, Cumhuriyet'in ilanından sonra modern bir başkent olarak planlanmış ve Almanya'dan davet edilen mimarlar tarafından tasarlanmıştır. Bugün Ankara, devlet kurumları, üniversiteler ve diplomatik misyonlarla ülkenin yönetim merkezidir.",
+                "expected": "Ankara, Cumhuriyet döneminde planlanmış Türkiye'nin başkentidir."
+            },
+            {
+                "input": "Pamukkale travertenleri, Denizli ilinde bulunan ve binlerce yılda oluşmuş doğal bir kireç taşı oluşumudur. Sıcak su kaynaklarından gelen kalsiyum karbonatlı su, beyaz traverten teraslarını oluşturmuştur. Bölge, hem doğal güzelliği hem de antik Hierapolis kenti kalıntılarıyla UNESCO Dünya Mirası Listesi'ndedir.",
+                "expected": "Pamukkale travertenleri, Denizli'de bulunan UNESCO Dünya Mirası doğal kireç taşı oluşumudur."
+            }
+        ]
+    },
+    {
+        "name": "sentiment",
+        "test_cases": [
+            {
+                "input": "Bu ürünü gerçekten çok beğendim. Kargo çok hızlıydı ve kalitesi beklediğimden daha iyi çıktı. Kesinlikle tekrar alacağım.",
+                "expected": "pozitif"
+            },
+            {
+                "input": "Ürün hiç beklendiği gibi değil. Resimlerde gördüğümden çok farklı çıktı ve kumaş kalitesi oldukça düşük. İade etmeyi düşünüyorum.",
+                "expected": "negatif"
+            },
+            {
+                "input": "Fiyatına göre idare eder bir ürün. Ne çok iyi ne de çok kötü. Ortalama bir deneyim oldu diyebilirim.",
+                "expected": "pozitif"
+            },
+            {
+                "input": "Kesinlikle hayal kırıklığı. Pil ömrü çok kısa ve şarjı çok çabuk bitiyor. Ayrıca yazılımı da sürekli donuyor. Paranıza yazık.",
+                "expected": "negatif"
+            },
+            {
+                "input": "Harika bir deneyim! Arkadaşıma hediye almıştım, çok mutlu oldu. Renkler canlı, malzeme sağlam. Herkese tavsiye ederim.",
+                "expected": "pozitif"
+            },
+            {
+                "input": "Müşteri hizmetleri çok ilgisizdi. Ürünü iade etmek istedim ama kimse yardımcı olmadı. Bir daha asla alışveriş yapmam.",
+                "expected": "negatif"
+            }
+        ]
+    },
+    {
+        "name": "qa",
+        "test_cases": [
+            {
+                "input": "Context: Türkiye'nin başkenti Ankara'dır. İstanbul ise en kalabalık şehirdir. İzmir, Ege Bölgesi'nin en büyük şehridir. Question: Türkiye'nin başkenti hangi şehirdir?",
+                "expected": "Ankara"
+            },
+            {
+                "input": "Context: Ay, Dünya'nın tek doğal uydusudur. Dünya'ya ortalama uzaklığı 384.400 km'dir. Ay'da atmosfer olmadığı için gündüz ve gece arasındaki sıcaklık farkı çok yüksektir. Question: Dünya'nın kaç tane doğal uydusu vardır?",
+                "expected": "Bir"
+            },
+            {
+                "input": "Context: Atatürk, 19 Mayıs 1919'da Samsun'a çıkarak Kurtuluş Savaşı'nı başlatmıştır. 29 Ekim 1923'te Cumhuriyet ilan edilmiş ve Atatürk ilk cumhurbaşkanı olmuştur. Question: Cumhuriyet hangi tarihte ilan edilmiştir?",
+                "expected": "29 Ekim 1923"
+            },
+            {
+                "input": "Context: Pi sayısı bir dairenin çevresinin çapına oranıdır. Yaklaşık değeri 3.14'tür. Matematikte en çok kullanılan sabitlerden biridir. Question: Pi sayısının yaklaşık değeri kaçtır?",
+                "expected": "3.14"
+            },
+            {
+                "input": "Context: İlk roman, Japon yazar Murasaki Shikibu tarafından 11. yüzyılda yazılan Genji'nin Hikayesi'dir. Roman, Japon saray hayatını anlatmaktadır. Question: İlk roman hangi yüzyılda yazılmıştır?",
+                "expected": "11. yüzyıl"
+            },
+            {
+                "input": "Context: Dünyanın en uzun nehri Nil'dir ve yaklaşık 6.650 km uzunluğundadır. Nil Nehri, Afrika kıtasında bulunur ve Mısır, Sudan, Uganda gibi ülkelerden geçer. Question: Dünyanın en uzun nehri hangisidir?",
+                "expected": "Nil"
+            }
+        ]
+    },
+    {
+        "name": "translation",
+        "test_cases": [
+            {
+                "input": "Translate the following English text to Turkish: 'Artificial intelligence is transforming the way we work and live. From healthcare to education, its impact is profound.'",
+                "expected": "Yapay zeka, çalışma ve yaşama şeklimizi dönüştürüyor. Sağlıktan eğitime, etkisi derindir."
+            },
+            {
+                "input": "Translate to Turkish: 'Climate change is one of the biggest challenges facing humanity. We must take immediate action to reduce carbon emissions.'",
+                "expected": "İklim değişikliği, insanlığın karşı karşıya olduğu en büyük zorluklardan biridir. Karbon emisyonlarını azaltmak için derhal harekete geçmeliyiz."
+            },
+            {
+                "input": "Translate to Turkish: 'The Mediterranean region is known for its beautiful beaches, delicious cuisine, and rich history.'",
+                "expected": "Akdeniz bölgesi, güzel plajları, lezzetli mutfağı ve zengin tarihi ile bilinir."
+            },
+            {
+                "input": "Translate to Turkish: 'Space exploration has led to numerous technological advancements that benefit life on Earth.'",
+                "expected": "Uzay keşfi, Dünya'daki yaşama fayda sağlayan çok sayıda teknolojik ilerlemeye yol açmıştır."
+            },
+            {
+                "input": "Translate to Turkish: 'Regular exercise and a balanced diet are essential for maintaining good health.'",
+                "expected": "Düzenli egzersiz ve dengeli beslenme, sağlıklı kalmak için gereklidir."
+            }
+        ]
+    },
+    {
+        "name": "code_generation",
+        "test_cases": [
+            {
+                "input": "Write a Python function that checks if a string is a palindrome. Return True if it is, False otherwise.",
+                "expected": "def is_palindrome(s): return s == s[::-1]"
+            },
+            {
+                "input": "Write a Python function that takes a list of numbers and returns the sum of all even numbers in the list.",
+                "expected": "def sum_even(numbers): return sum(n for n in numbers if n % 2 == 0)"
+            },
+            {
+                "input": "Write a Python function that finds the maximum value in a list without using the built-in max() function.",
+                "expected": "def find_max(lst): max_val = lst[0]; for n in lst: if n > max_val: max_val = n; return max_val"
+            },
+            {
+                "input": "Write a Python function that counts the frequency of each character in a string and returns it as a dictionary.",
+                "expected": "def char_freq(s): return {c: s.count(c) for c in set(s)}"
+            },
+            {
+                "input": "Write a Python function that merges two sorted lists into one sorted list.",
+                "expected": "def merge_sorted(a, b): return sorted(a + b)"
+            }
+        ]
+    }
+]
